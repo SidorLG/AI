@@ -1,0 +1,9 @@
+algorithm,actual\predicted,unacc,acc,good,vgood
+handcrafted,unacc,238,1,3,0
+handcrafted,acc,54,7,14,2
+handcrafted,good,0,7,6,1
+handcrafted,vgood,0,0,1,12
+induced,unacc,234,8,0,0
+induced,acc,0,75,1,1
+induced,good,0,0,14,0
+induced,vgood,0,0,0,13

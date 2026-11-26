@@ -1,0 +1,24 @@
+IF safety=low THEN unacc
+IF persons=2 THEN unacc
+IF buying=vhigh AND maint=high THEN unacc
+IF buying=vhigh AND maint=vhigh THEN unacc
+IF buying=high AND maint=vhigh THEN unacc
+IF doors=2 AND persons=more AND lug_boot=small THEN unacc
+IF buying=high AND lug_boot=small AND safety=med THEN unacc
+IF buying=vhigh AND lug_boot=small AND safety=med THEN unacc
+IF maint=vhigh AND lug_boot=small AND safety=med THEN unacc
+IF buying=high THEN acc
+IF maint=vhigh THEN acc
+IF buying=low AND lug_boot=big AND safety=high THEN vgood
+IF buying=vhigh THEN acc
+IF doors=5more AND lug_boot=med AND safety=high THEN vgood
+IF doors=4 AND lug_boot=med AND safety=high THEN vgood
+IF maint=low AND lug_boot=big AND safety=high THEN vgood
+IF maint=med AND lug_boot=big AND safety=high THEN vgood
+IF maint=high THEN acc
+IF buying=med AND maint=med THEN acc
+IF lug_boot=small AND safety=med THEN acc
+IF doors=2 AND lug_boot=med AND safety=med THEN acc
+IF maint=low THEN good
+IF maint=med THEN good
+DEFAULT THEN unacc
